@@ -14,15 +14,15 @@ x install Personal_AI_Infrastructure
 
 ## Code insight
 
-Total: **615,671** lines of code across **2811** files in the top 5 languages.
+Total: **635,518** lines of code across **2886** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 480,970 | 95,569 | 40,630 | 2148 |
-| Tsx | 77,144 | 6,161 | 5,068 | 301 |
-| Json | 29,015 | 0 | 6 | 231 |
-| Yaml | 11,333 | 1,530 | 985 | 113 |
-| Css | 6,189 | 425 | 427 | 18 |
+| TypeScript | 499,073 | 100,174 | 42,035 | 2202 |
+| Tsx | 77,175 | 6,188 | 5,074 | 301 |
+| Json | 30,126 | 0 | 6 | 233 |
+| Yaml | 11,870 | 1,655 | 985 | 132 |
+| Css | 6,185 | 424 | 427 | 18 |
 
 ## Source
 
@@ -32,27 +32,27 @@ Total: **615,671** lines of code across **2811** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v10.0.215.1` (2026-12-11)
-- **Last commit**: 2026-12-12
+- **Latest**: `v10.0.311.1` (2026-12-13)
+- **Last commit**: 2026-12-13
 
 ## Popularity
 
-- **Stars**: 20,923 · **Forks**: 2,613 · **Open issues**: 2,008 · **Contributors**: 36
+- **Stars**: 20,933 · **Forks**: 2,614 · **Open issues**: 2,035 · **Contributors**: 36
 
 ## Totals (cumulative)
 
-- **Releases**: 30 · **Merged PRs**: 49 · **Open PRs**: 0 · **Closed issues**: 1971 · **Open issues**: 37 · **Commits**: 728
+- **Releases**: 31 · **Merged PRs**: 49 · **Open PRs**: 8 · **Closed issues**: 1971 · **Open issues**: 64 · **Commits**: 731
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 1 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-14 | 2 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-14 | 2 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-16 | 10 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-18 | 20 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-23 | 30 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-14 | 2 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-15 | 3 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-15 | 3 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-17 | 11 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-19 | 21 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-24 | 31 | 0 | 0 | 0 | 0 | 0 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for Personal_AI_Infrastructure lives in the [x-cmd/install](htt
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T12:13:50Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T13:00:59Z._
