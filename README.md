@@ -37,22 +37,22 @@ Total: **635,518** lines of code across **2886** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 21,008 · **Forks**: 2,620 · **Open issues**: 2,223 · **Contributors**: 36
+- **Stars**: 21,025 · **Forks**: 2,620 · **Open issues**: 2,244 · **Contributors**: 36
 
 ## Totals (cumulative)
 
-- **Releases**: 31 · **Merged PRs**: 49 · **Open PRs**: 26 · **Closed issues**: 2039 · **Open issues**: 184 · **Commits**: 731
+- **Releases**: 31 · **Merged PRs**: 49 · **Open PRs**: 28 · **Closed issues**: 2039 · **Open issues**: 205 · **Commits**: 731
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 2 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-21 | 3 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-21 | 3 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-23 | 11 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-25 | 21 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-30 | 31 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-21 | 2 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-22 | 3 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-22 | 3 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-24 | 11 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-26 | 21 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-31 | 31 | 0 | 0 | 0 | 0 | 0 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for Personal_AI_Infrastructure lives in the [x-cmd/install](htt
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T04:02:05Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T04:35:28Z._
